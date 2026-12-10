@@ -2,12 +2,15 @@ package com.springboot.order;
 
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
+import org.springframework.stereotype.Controller;
 import org.springframework.web.bind.annotation.*;
+import org.springframework.web.bind.annotation.ResponseBody;
 
 import java.util.HashMap;
 import java.util.Map;
 
-@RestController
+@Controller
+@ResponseBody
 @RequestMapping("/v1/orders")
 public class OrderController {
     @PostMapping
